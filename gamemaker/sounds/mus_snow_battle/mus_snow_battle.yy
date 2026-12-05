@@ -1,0 +1,25 @@
+{
+  "$GMSound":"v2",
+  "%Name":"mus_snow_battle",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":1,
+  "conversionMode":0,
+  "duration":76.094694,
+  "name":"mus_snow_battle",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mus_snow_battle.ogg",
+  "type":1,
+  "volume":1.0,
+}

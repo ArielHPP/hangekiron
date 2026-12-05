@@ -1,0 +1,9 @@
+sprite_index = spr_part_spark; // particula feita pelo artista (branca, pintada pela cor)
+image_blend = c_yellow;
+image_xscale = 1; // tamanho natural (sem mixel)
+image_yscale = 1;
+image_alpha = 0.9;
+image_speed = 0;
+speed = 2;
+direction = random(360);
+lifetime = 15;

@@ -1,0 +1,12 @@
+{
+  "$GMShader":"",
+  "%Name":"sh_dark",
+  "name":"sh_dark",
+  "parent":{
+    "name":"Sprites",
+    "path":"folders/Sprites.yy",
+  },
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}
