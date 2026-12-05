@@ -1,9 +1,17 @@
 # Hangekiron
 
-Roguelike feito em GameMaker (IDE 2026.1.0.27).
+A roguelike game made with GameMaker (IDE 2026.1.0.27).
 
-- `gamemaker/` - projeto do GameMaker. Abra `quebrei tudo.yyp`.
-- `web/` - versao HTML/JavaScript (a mesma publicada no itch.io).
-  Para rodar: `cd web && python3 -m http.server 8080` e abra http://localhost:8080
+- `gamemaker/` - GameMaker project. Open `Hangekiron.yyp`.
+- `web/` - HTML/JavaScript version (the same version published on itch.io).
 
-Fontes: Porto Buena (SIL OFL), TerrabloX (Darrell Flood, donationware), born2bsporty.
+To run locally:
+```bash
+cd web && python3 -m http.server 8080
+```
+Then open http://localhost:8080 in your browser.
+
+**Fonts:**
+- Porto Buena (SIL Open Font License)
+- TerrabloX (Darrell Flood, donationware)
+- born2bsporty
